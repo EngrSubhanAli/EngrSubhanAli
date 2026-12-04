@@ -2,7 +2,7 @@
 
 🤖 Building AI agents & intelligent automations.
 
-* Previously **1.5 years** of Flutter frontend development.
+* Previously **2 years** of Flutter frontend development.
 * Now focused on **AI Automation, AI Agents, LLMs, Python & n8n**.
 * I don't post on LinkedIn—GitHub is where I share what I'm building and learning.
 
